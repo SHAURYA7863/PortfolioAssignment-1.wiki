@@ -1,0 +1,4 @@
+Welcome to the PortfolioAssignment-1 wiki!
+The goal of private repositories is to keep your code safe from prying eyes. Such as programmes that are currently proprietary to you and that you do not wish to distribute. It's essentially a remote repository where you may back up your confidential code.
+
+In regards to your concerns that your code may be deficient if you share things publicly, you shouldn't be concerned. Simply having a github account (at the time of writing) indicates that you belong to a higher echelon of programmers, and recruiters, in my experience, merely look at the code briefly to see what you've done. Even if your code has some errors, it is still a stronger indicator for your prospective employer.
